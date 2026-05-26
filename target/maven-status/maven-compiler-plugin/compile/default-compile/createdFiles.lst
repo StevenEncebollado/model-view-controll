@@ -1,0 +1,11 @@
+com\auth\view\LoginFrame.class
+com\auth\App.class
+com\auth\utils\LoggerUtil.class
+com\auth\controller\AuthController.class
+com\auth\utils\PasswordUtils.class
+com\auth\dao\UserDAO.class
+com\auth\service\AuthService.class
+com\auth\dao\DatabaseConnection.class
+com\auth\view\MainFrame.class
+com\auth\model\User.class
+com\auth\view\RegisterFrame.class
