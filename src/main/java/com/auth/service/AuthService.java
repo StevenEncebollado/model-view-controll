@@ -43,11 +43,10 @@ public class AuthService {
 
             String hashedPassword = PasswordUtils.hashPassword(password);
             User newUser = new User(username, email, hashedPassword);
-            boolean saved = userDAO.saveUser(newUser);
+            boolean saved = userDAO.registerUserAtomically(newUser);
 
             if (saved) {
                 LoggerUtil.logRegister(username, email);
-                userDAO.logAction("REGISTER", username, "Nuevo usuario registrado");
                 return true;
             }
         } catch (SQLException e) {

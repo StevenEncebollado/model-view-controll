@@ -4,6 +4,7 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.sql.Statement;
 import java.sql.Timestamp;
 
 import com.auth.model.User;
@@ -40,6 +41,26 @@ public class UserDAO {
             }
         }
         return false;
+    }
+
+    public boolean registerUserAtomically(User user) throws SQLException {
+        try (Connection conn = DatabaseConnection.getConnection()) {
+            conn.setAutoCommit(false);
+            try {
+                int userId = insertUser(conn, user);
+
+                if (Boolean.getBoolean("auth.simulateDbFailure")) {
+                    throw new SQLException("Simulacion de falla antes del commit");
+                }
+
+                insertLog(conn, "REGISTER", userId, "Nuevo usuario registrado");
+                conn.commit();
+                return true;
+            } catch (SQLException e) {
+                conn.rollback();
+                throw e;
+            }
+        }
     }
 
     public User findByUsername(String username) throws SQLException {
@@ -93,6 +114,37 @@ public class UserDAO {
              PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, action);
             stmt.setInt(2, user.getId());
+            stmt.setString(3, description);
+            stmt.executeUpdate();
+        }
+    }
+
+    private int insertUser(Connection conn, User user) throws SQLException {
+        String sql = "INSERT INTO users (username, email, password) VALUES (?, ?, ?)";
+        try (PreparedStatement stmt = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
+            stmt.setString(1, user.getUsername());
+            stmt.setString(2, user.getEmail());
+            stmt.setString(3, user.getPassword());
+
+            int rowsInserted = stmt.executeUpdate();
+            if (rowsInserted > 0) {
+                try (ResultSet generatedKeys = stmt.getGeneratedKeys()) {
+                    if (generatedKeys.next()) {
+                        int userId = generatedKeys.getInt(1);
+                        user.setId(userId);
+                        return userId;
+                    }
+                }
+            }
+        }
+        return -1;
+    }
+
+    private void insertLog(Connection conn, String action, int userId, String description) throws SQLException {
+        String sql = "INSERT INTO logs (action, user_id, description) VALUES (?, ?, ?)";
+        try (PreparedStatement stmt = conn.prepareStatement(sql)) {
+            stmt.setString(1, action);
+            stmt.setInt(2, userId);
             stmt.setString(3, description);
             stmt.executeUpdate();
         }

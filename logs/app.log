@@ -48,3 +48,274 @@
 2026-05-25 21:34:36 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - LOGOUT: Steven
 2026-05-25 21:34:37 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
 2026-05-25 21:34:37 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame cerrado - Usuario deslogueado
+2026-05-26 08:38:36 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 08:38:36 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 08:38:36 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 08:38:36 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 08:40:36 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 08:40:36 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 08:40:37 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 08:40:37 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 08:40:38 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 08:40:38 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 08:41:38 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: Steven
+2026-05-26 08:41:38 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:41:38 [AWT-EventQueue-0] WARN  LoggerUtil - REGISTER_FAILED - Username: Steven, Reason: Usuario o email ya existe
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: Alexandre
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - USER_SAVED: Alexandre
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: Alexandre, Email: Alexandre@gmail.com
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:06 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:07 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 08:42:07 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-05-26 08:42:15 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: Alexandre
+2026-05-26 08:42:15 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:16 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: Alexandre
+2026-05-26 08:42:16 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:16 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 08:42:17 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: Alexandre
+2026-05-26 08:42:17 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-05-26 08:51:48 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - LOGOUT: Alexandre
+2026-05-26 08:51:49 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 08:51:49 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame cerrado - Usuario deslogueado
+2026-05-26 08:59:53 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 08:59:53 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 08:59:53 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 08:59:53 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 09:00:13 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 09:00:13 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 09:00:55 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: Juan
+2026-05-26 09:00:55 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:00:56 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:00:56 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - USER_SAVED: Juan
+2026-05-26 09:00:56 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: Juan, Email: juan@juan.com
+2026-05-26 09:00:56 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:00:56 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:00:58 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:00:58 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-05-26 09:01:31 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 09:01:31 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 09:01:31 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:01:31 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 09:01:34 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 09:01:34 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 09:01:54 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:01:54 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-05-26 09:02:50 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 09:02:50 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 09:02:50 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:02:50 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 09:02:52 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 09:02:52 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 09:03:33 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: JOSHOA
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - USER_SAVED: JOSHOA
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: JOSHOA, Email: xd@xd.com
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:03:44 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:03:48 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:03:48 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-05-26 09:06:56 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-05-26 09:06:56 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-05-26 09:06:56 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:06:56 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-05-26 09:07:00 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 09:07:00 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 09:07:52 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: ALEXPALMA
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - USER_SAVED: ALEXPALMA
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: ALEXPALMA, Email: ALEX@GMAIL.COM
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:08:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:08:31 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:08:31 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-05-26 09:09:15 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-05-26 09:09:15 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: JOSHOAMATEO
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - USER_SAVED: JOSHOAMATEO
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: JOSHOAMATEO, Email: JOSHOAA@GMAIL.COM
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:16:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-05-26 09:16:28 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-05-26 09:16:28 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-06-01 20:38:26 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 20:38:26 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 20:38:26 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 20:38:26 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 20:38:41 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 20:38:41 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 20:38:58 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: EMILIO
+2026-06-01 20:38:58 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 20:38:58 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 20:38:58 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: EMILIO, Email: EMILIO@GMAIL.COM
+2026-06-01 20:38:59 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 20:38:59 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-06-01 20:39:22 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: EMILIO
+2026-06-01 20:39:22 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 20:39:22 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: EMILIO
+2026-06-01 20:39:22 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 20:39:22 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 20:39:23 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: EMILIO
+2026-06-01 20:39:23 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-06-01 20:39:27 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - LOGOUT: EMILIO
+2026-06-01 20:39:28 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 20:39:28 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame cerrado - Usuario deslogueado
+2026-06-01 21:03:52 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 21:03:52 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 21:03:53 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:03:53 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 21:03:55 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 21:03:55 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 21:04:20 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: MATEO
+2026-06-01 21:04:23 [AWT-EventQueue-0] WARN  LoggerUtil - REGISTER_FAILED - Username: MATEO, Reason: Las contraseñas no coinciden
+2026-06-01 21:04:39 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 21:04:39 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 21:04:39 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:04:39 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 21:04:47 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 21:04:47 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 21:05:20 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: SAMUEL
+2026-06-01 21:05:20 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:05:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:05:21 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: SAMUEL, Email: SAMUEL@GMAIL.COM
+2026-06-01 21:05:22 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:05:22 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-06-01 21:05:28 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: SAMUEL
+2026-06-01 21:05:28 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:05:28 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: SAMUEL
+2026-06-01 21:05:28 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:05:28 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:05:29 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: SAMUEL
+2026-06-01 21:05:29 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-06-01 21:06:49 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 21:06:49 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 21:06:49 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:06:49 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 21:07:01 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: SAMUEL
+2026-06-01 21:07:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:01 [AWT-EventQueue-0] WARN  LoggerUtil - LOGIN_FAILED - Usuario: SAMUEL
+2026-06-01 21:07:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:26 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: SAMUEL
+2026-06-01 21:07:26 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:27 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: SAMUEL
+2026-06-01 21:07:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:07:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: SAMUEL
+2026-06-01 21:07:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-06-01 21:07:33 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - LOGOUT: SAMUEL
+2026-06-01 21:07:34 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:07:34 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame cerrado - Usuario deslogueado
+2026-06-01 21:07:40 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 21:07:40 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 21:08:00 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de registro: ANDREA
+2026-06-01 21:08:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:08:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:08:01 [AWT-EventQueue-0] INFO  LoggerUtil - REGISTER_SUCCESS - Username: ANDREA, Email: ANDREA@GMAIL.COM
+2026-06-01 21:08:05 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:08:05 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Vuelto a LoginFrame desde RegisterFrame
+2026-06-01 21:08:18 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: ANDREA
+2026-06-01 21:08:18 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:08:18 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: ANDREA
+2026-06-01 21:08:18 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:08:18 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:08:20 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: ANDREA
+2026-06-01 21:08:20 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-06-01 21:09:45 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:45 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:45 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:45 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:50 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:50 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:50 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:09:50 [main] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:38 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 21:28:38 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 21:28:39 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:39 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:39 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:28:39 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 21:28:41 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:41 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:54 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:54 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:54 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 21:28:54 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 21:28:55 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:55 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:55 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:55 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:59 [main] INFO  LoggerUtil - === APLICACIÓN INICIADA ===
+2026-06-01 21:28:59 [main] INFO  LoggerUtil - Sistema de Autenticación iniciado
+2026-06-01 21:28:59 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:59 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:28:59 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:28:59 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - APP_START: LoginFrame inicializado exitosamente
+2026-06-01 21:29:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:01 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:03 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:03 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:05 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:05 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:07 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:07 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:09 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:09 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:11 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:11 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:13 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:13 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:15 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:15 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:17 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:17 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:19 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:19 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:21 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:23 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:25 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:25 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:26 [AWT-EventQueue-0] INFO  LoggerUtil - Intento de login: SAMUEL
+2026-06-01 21:29:26 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:26 [AWT-EventQueue-0] INFO  LoggerUtil - LOGIN_SUCCESS - Usuario: SAMUEL
+2026-06-01 21:29:26 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:26 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame abierto para usuario: SAMUEL
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto MainFrame después de login exitoso
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:27 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:29 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - LOGOUT: SAMUEL
+2026-06-01 21:29:29 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:29 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:29 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:29 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: LoginFrame abierto
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: MainFrame cerrado - Usuario deslogueado
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: RegisterFrame abierto
+2026-06-01 21:29:30 [AWT-EventQueue-0] INFO  LoggerUtil - ACTION - UI_EVENT: Abierto RegisterFrame desde LoginFrame
+2026-06-01 21:29:31 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:31 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:31 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:31 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:32 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:32 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:32 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:32 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:33 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:33 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:33 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
+2026-06-01 21:29:33 [AWT-EventQueue-0] INFO  LoggerUtil - Conexión a BD exitosa
